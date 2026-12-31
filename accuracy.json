@@ -1,0 +1,7 @@
+{
+ "charts": 1000,
+ "years": "1900 to 2030",
+ "max_planet_arcsec": 2.448839985140694,
+ "max_asc_arcsec": 0.0024847362055879785,
+ "max_true_node_arcsec": 53.28419385223242
+}
