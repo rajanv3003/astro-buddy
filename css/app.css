@@ -209,4 +209,37 @@ input[type=range] { width: 100%; accent-color: var(--saffron); }
 .stat .k { font-size: 12px; color: var(--ink-3); }
 .loading { padding: 40px; color: var(--ink-3); }
 .empty { text-align: center; padding: 60px 20px; }
+#menuBtn { display: none; }
 @media (max-width: 1000px) { .grid2, .skywrap, .hero { grid-template-columns: 1fr; } #app { grid-template-columns: 210px 1fr; } }
+
+/* ---------------- phones */
+@media (max-width: 760px) {
+  #app { display: block; height: auto; min-height: 100vh; }
+  #side { position: sticky; top: 0; z-index: 30; max-height: 58px; overflow: hidden; padding: 12px 14px; transition: max-height .25s; }
+  #side.open { max-height: 100vh; overflow-y: auto; }
+  .brand { padding-bottom: 12px; }
+  .brand .tiny { margin-left: 0; }
+  #learnToggle { margin-left: auto !important; }
+  #menuBtn { display: inline-block; font-size: 15px; padding: 3px 11px; }
+  #main { overflow: visible; padding: 18px 14px 60px; }
+  h1 { font-size: 27px; }
+  .hero { padding: 22px 18px; min-height: 0; }
+  .hero h1 { font-size: 32px; }
+  .hero .trio { gap: 14px; grid-template-columns: repeat(3, 1fr); }
+  .hero .trio div { min-width: 0; }
+  .hero .trio .v { font-size: 17px; }
+  #heroWheel { justify-self: center !important; max-width: 300px !important; }
+  .grid2, .grid3, .skywrap { grid-template-columns: minmax(0, 1fr); }
+  .page-head { gap: 10px; }
+  .page-head .seg { order: 3; }
+  .card { padding: 14px; }
+  .kv { grid-template-columns: 100px 1fr; }
+  .prow { grid-template-columns: 24px 1fr auto; }
+  .prow .deg { display: none; }
+  table.t { font-size: 12.5px; }
+  .card:has(> table.t) { overflow-x: auto; }
+  .composer { flex-direction: column; }
+  .pal-box { width: 92vw; }
+  .msg { max-width: 100%; }
+  .tip { max-width: 86vw; }
+}

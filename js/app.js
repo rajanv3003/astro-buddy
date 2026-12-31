@@ -192,7 +192,8 @@ function setupPalette() {
 // ---------------------------------------------------------------- boot
 document.getElementById("themeBtn").onclick = () => { state.settings.theme = state.settings.theme === "dark" ? "light" : "dark"; save(); applySettings(); };
 document.getElementById("learnToggle").onclick = () => { state.settings.learn = !state.settings.learn; save(); applySettings(); };
-window.addEventListener("hashchange", route_);
+window.addEventListener("hashchange", () => { document.getElementById("side").classList.remove("open"); route_(); });
+document.getElementById("menuBtn").onclick = () => document.getElementById("side").classList.toggle("open");
 applySettings();
 setupTips();
 setupPalette();
